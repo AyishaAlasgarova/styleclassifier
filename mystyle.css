@@ -1,0 +1,187 @@
+
+     #uploadedImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.site-header {
+  width: 100vw;
+  background: #532222;
+  padding: 28px 50px;
+
+}
+
+.header-inner {
+  width: 100%;
+  max-width: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+
+.brand {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.category a {
+  margin-left: 32px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 13px;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: #dcdcdc;
+  text-decoration: none;
+}
+
+body {
+  min-height: 100px;
+  background: #f4f1ee;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: none;
+  font-family: 'Inter', sans-serif;
+  color: #2b2b2b;
+}
+
+h1 {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 45px;
+  font-weight: 600;
+  margin-top: 30px;
+  margin-bottom: 40px;
+  letter-spacing: 0.5px;
+  color: #7a3f3f;
+}
+
+h3 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight:200;
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #726e6e;
+}
+
+p {
+  margin-bottom: 30px;
+}
+
+input[type="file"] {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  padding: 10px 14px;
+  border-radius: 30px;
+  border: 2px solid #c6bdb7;
+  background: transparent;
+  cursor: pointer;
+  color: #2b2b2b;
+}
+
+
+input[type="file"]::file-selector-button {
+  border: none;
+  background: #a46a6a;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 20px;
+  margin-right: 10px;
+  cursor: pointer;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+#preview {
+  width: 360px;
+  height: 400px;
+  background: #d6cfc9;
+  border-radius: 28px;
+  padding: 16px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+#label-container {
+  width: 360px;
+  padding: 22px;
+  background: #ffffff;
+  border-radius: 24px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-size: 20px;
+  text-align: center;
+  color: #7a3f3f;
+  letter-spacing: 0.8px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+.result {
+  margin-bottom: 12px;
+}
+
+.result-name {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.bar {
+  width: 100%;
+  height: 10px;
+  background: #e0e0e0;
+  border-radius: 6px;
+}
+
+.fill {
+  height: 10px;
+  background: #7a3f3f;
+  border-radius: 6px;
+}
+
+/* FOOTER */
+.site-footer {
+  width: 100%;
+  background: #532222;
+  margin-top: 120px;
+  padding: 50px 30px;
+}
+
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+.footer-links a{
+    font-size: 20px;
+    color: #d9bebe;
+    text-decoration: none;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer-links a:hover {
+  color: #fbe4e4;
+  cursor: pointer;
+
+}
+
+.footer-copy {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  color: #998181;
+  margin-top: 15px;
+}

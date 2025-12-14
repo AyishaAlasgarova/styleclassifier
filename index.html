@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find My Fashion Style</title>
+
+   <link rel="stylesheet" href="mystyle.css"> 
+
+</head>
+<header>
+ <header class="site-header">
+  <div class="header-inner">
+    <div class="brand">StyleFinder</div>
+
+    <nav class="category">
+      <a class="active" href="#">Women</a>
+      <a href="#">Men</a>
+      <a href="#">Blog</a>
+      <a href="#">About</a>
+    </nav>
+  </div>
+</header>
+  </nav>
+</header>
+<body>
+
+    <h1>Fashion Style Classifier</h1>
+    <h3>Discover which style your fashion look like💃</h3>
+    
+    
+
+    <!-- 이미지 업로드를 위한 파일 입력 필드 -->
+    <p><input type="file" id="imageInput" accept="image/*"></p>
+
+    <!-- 업로드된 이미지를 미리보기로 표시할 영역 -->
+     
+    <div id="preview">
+        <img src="intro.png" id="uploadedImage" alt="Uploaded Image">
+    </div>
+     <br>
+    <!-- 모델의 예측 결과를 표시할 영역 -->
+    <div id="label-container"></div>
+
+
+    <!-- TensorFlow.js 및 Teachable Machine 라이브러리 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+
+    <!-- 모델 및 예측 관련 스크립트 -->
+    <script type="text/javascript" src="myjs.js"></script>
+      
+<footer class="site-footer">
+  <div class="footer-inner">
+
+    <div class="footer-links">
+      <a href="#">Contact ㅣ</a>
+      <a href="#">Privacy Policy ㅣ</a>
+      <a href="#">Terms of Service</a>
+    </div>
+
+    <p class="footer-copy">© 2025 StyleFinder. All rights reserved.</p>
+
+  </div>
+</footer>
+</body>
+</html>
